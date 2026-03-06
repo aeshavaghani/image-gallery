@@ -88,7 +88,6 @@ windsurf-project/
 - File size display
 - Image format detection
 
-## Design Features
 
 ### Visual Elements
 - **Gradient Accents**: Purple-to-pink gradients for visual interest
